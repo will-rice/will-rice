@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Will Rice! 👋
+# Hi, I'm Will Rice 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;Generative+AI+Specialist;Computer+Vision+Expert;Open+Source+Contributor" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=900&color=2E9EF7&center=true&vCenter=true&width=700&lines=Machine+Learning+Engineer;Generative+AI+%7C+Computer+Vision;Building+practical+AI+systems" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-rice)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/_Will_Rice)
@@ -16,47 +16,28 @@
 
 ## 🚀 About Me
 
-<table>
-<tr>
-<td width="50%">
+- 🎯 **Machine Learning Engineer** with an M.S. in Computer Science  
+- 📄 Thesis: **Generative Models for Subsurface Imaging**  
+- 🔬 Focused on **Generative AI**, **Computer Vision**, and **Audio ML**  
+- 💡 Interested in research, open source, and production-ready AI systems
 
-### 👨‍💻 Professional Profile
+## 🎯 What I'm Working On
 
-🎯 **Role**: Machine Learning Engineer  
-🎓 **Education**: M.S. Computer Science  
-📄 **Thesis**: Generative Models for Subsurface Imaging
+- 🗣️ Lip-sync technology
+- 🎬 AI-assisted video editing
+- 🌊 Diffusion model research for vision tasks
 
-### 🔬 Specialization
-- 🤖 Generative AI
-- 👁️ Computer Vision
-- 🎵 Audio ML
+## 🌱 Currently Learning
 
-</td>
-<td width="50%">
-
-### 🎯 Current Focus
-- 🗣️ Lipsync Technology
-- 🎬 Video Editing
-- 🌊 Diffusion Models
-
-### 💡 Interests
-- 🔬 Research
-- 🌟 Open Source
-- 💻 Software Engineering
-
-</td>
-</tr>
-</table>
-
-> 💭 *Thanks for stopping by! Let's build something amazing together!*
+- Latest ML/AI research papers
+- Advanced PyTorch workflows
+- Software engineering best practices
 
 ---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-### 🤖 Machine Learning & AI
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -66,32 +47,12 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Lightning](https://img.shields.io/badge/Lightning-792EE5?style=for-the-badge&logo=lightning&logoColor=white)
 
-### 🎯 Model Expertise
-
 </div>
 
-<table align="center">
-<tr>
-<td width="50%">
+### Model Expertise
 
-**Generative Models**
-- 🌊 Diffusion Models
-- 🎭 GANs (Generative Adversarial Networks)
-- 🔄 VAEs (Variational Autoencoders)
-- 🌀 Flow-based Models
-
-</td>
-<td width="50%">
-
-**Core ML Techniques**
-- 🎯 Self-Supervised Learning
-- 📊 Classification
-- 📈 Regression
-- 🔍 Clustering
-
-</td>
-</tr>
-</table>
+- **Generative Models:** Diffusion Models, GANs, VAEs, Flow-based Models
+- **Core Techniques:** Self-Supervised Learning, Classification, Regression, Clustering
 
 ---
 
@@ -100,79 +61,32 @@
 <div align="center">
 
 ![Will's GitHub stats](https://github-readme-stats.vercel.app/api?username=will-rice&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=will-rice&theme=tokyonight&hide_border=true&background=1a1b27)
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=will-rice&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27)
 
 </div>
 
 ---
 
-## 🎯 What I'm Up To
+## 🤝 Open to Collaborate On
 
-<table>
-<tr>
-<td width="50%">
-
-### 👨‍💻 Currently Working On
-```yaml
-projects:
-  - Generative Models in Computer Vision
-  - Lipsync Technology
-  - Video Editing with AI
-  - Diffusion Model Research
-```
-
-</td>
-<td width="50%">
-
-### 🌱 Currently Learning
-```yaml
-learning:
-  - Latest ML/AI Research Papers
-  - Software Engineering Best Practices
-  - LeetCode Problem Solving
-  - Advanced PyTorch Techniques
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🤝 Let's Collaborate!
-
-I'm always excited to collaborate on:
-
-- 🔬 **Research Projects** - Pushing the boundaries of AI/ML
-- 🌟 **Open Source** - Contributing to impactful projects
-- 💡 **Generative AI** - Building next-gen creative tools
-- 🎓 **Knowledge Sharing** - Writing, teaching, and learning together
-
----
+- 🔬 Research projects in AI/ML
+- 🌟 Impactful open-source work
+- 💡 Generative AI products and tooling
+- 🎓 Teaching, writing, and knowledge sharing
 
 ## 📫 Connect With Me
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-rice)
-[![Twitter](https://img.shields.io/badge/Follow_me_on_Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/_Will_Rice)
-[![LeetCode](https://img.shields.io/badge/Challenge_me_on_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/will-rice/)
-[![Kaggle](https://img.shields.io/badge/Compete_on_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/willrice)
-
-</div>
+- LinkedIn: [william-rice](https://www.linkedin.com/in/william-rice)
+- Twitter/X: [@_Will_Rice](https://twitter.com/_Will_Rice)
+- LeetCode: [will-rice](https://leetcode.com/will-rice/)
+- Kaggle: [willrice](https://www.kaggle.com/willrice)
 
 ---
 
 <div align="center">
 
-### 💭 Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### ✨ Thanks for visiting! ✨
+✨ Thanks for visiting — let's build something meaningful.
 
 ![](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
 
