@@ -1,179 +1,28 @@
-<div align="center">
+# Will Rice
 
-# Hi there, I'm Will Rice! 👋
+ML engineer, nine years in speech and audio.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Machine+Learning+Engineer;Generative+AI+Specialist;Computer+Vision+Expert;Open+Source+Contributor" alt="Typing SVG" />
+I work on real-time lip sync — audio-driven talking heads, and the inference
+work that gets them running in real time: 2-step distillation, distilled VAE,
+FP8 quantization, TensorRT. Before that, production TTS and STT serving on
+multi-GPU infrastructure, streaming pipelines with endpointing, voice activity
+detection and CTC decoding, and on-device ASR and NLU under embedded
+constraints.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-rice)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/_Will_Rice)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/will-rice/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/willrice)
-[![Profile Views](https://komarev.com/ghpvc/?username=will-rice&color=blueviolet&style=for-the-badge)](https://github.com/will-rice)
+## Selected work
 
-</div>
+| | |
+| --- | --- |
+| [TFHubert](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/models/hubert/modeling_tf_hubert.py) / [TFWav2Vec2](https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/models/wav2vec2/modeling_tf_wav2vec2.py) | TensorFlow implementations of Meta's self-supervised speech models, in `huggingface/transformers` |
+| [vadkit](https://github.com/will-rice/vadkit) | Multi-provider voice activity detection — FireRedVAD, Silero, FSMN-VAD, WebRTC — behind one streaming API for endpointing |
+| [pe-av-syncnet](https://github.com/will-rice/pe-av-syncnet) | SyncNet on Meta's Perception Encoder audio-visual representations, for lip-sync evaluation |
+| [whisper-rl](https://github.com/will-rice/whisper-rl) | Reinforcement learning on Whisper, past what supervised fine-tuning reaches |
+| [denoisers](https://github.com/will-rice/denoisers) | PyTorch waveform denoisers for speech enhancement |
+| [spokestack-python](https://github.com/spokestack/spokestack-python) | Python library for embedded speech: on-device wake word, ASR and natural language understanding |
+| [ai-agent-security-2026](https://github.com/will-rice/ai-agent-security-2026) | Kaggle gold — red-teaming LLM agents for multi-step tool-misuse attacks |
 
----
+## Consulting
 
-## 🚀 About Me
+Available for consulting on speech, ASR/TTS and inference optimization.
 
-<table>
-<tr>
-<td width="50%">
-
-### 👨‍💻 Professional Profile
-
-🎯 **Role**: Machine Learning Engineer  
-🎓 **Education**: M.S. Computer Science  
-📄 **Thesis**: Generative Models for Subsurface Imaging
-
-### 🔬 Specialization
-- 🤖 Generative AI
-- 👁️ Computer Vision
-- 🎵 Audio ML
-
-</td>
-<td width="50%">
-
-### 🎯 Current Focus
-- 🗣️ Lipsync Technology
-- 🎬 Video Editing
-- 🌊 Diffusion Models
-
-### 💡 Interests
-- 🔬 Research
-- 🌟 Open Source
-- 💻 Software Engineering
-
-</td>
-</tr>
-</table>
-
-> 💭 *Thanks for stopping by! Let's build something amazing together!*
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 🤖 Machine Learning & AI
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Lightning](https://img.shields.io/badge/Lightning-792EE5?style=for-the-badge&logo=lightning&logoColor=white)
-
-### 🎯 Model Expertise
-
-</div>
-
-<table align="center">
-<tr>
-<td width="50%">
-
-**Generative Models**
-- 🌊 Diffusion Models
-- 🎭 GANs (Generative Adversarial Networks)
-- 🔄 VAEs (Variational Autoencoders)
-- 🌀 Flow-based Models
-
-</td>
-<td width="50%">
-
-**Core ML Techniques**
-- 🎯 Self-Supervised Learning
-- 📊 Classification
-- 📈 Regression
-- 🔍 Clustering
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Will's GitHub stats](https://github-readme-stats.vercel.app/api?username=will-rice&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=will-rice&theme=tokyonight&hide_border=true&background=1a1b27)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=will-rice&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27)
-
-</div>
-
----
-
-## 🎯 What I'm Up To
-
-<table>
-<tr>
-<td width="50%">
-
-### 👨‍💻 Currently Working On
-```yaml
-projects:
-  - Generative Models in Computer Vision
-  - Lipsync Technology
-  - Video Editing with AI
-  - Diffusion Model Research
-```
-
-</td>
-<td width="50%">
-
-### 🌱 Currently Learning
-```yaml
-learning:
-  - Latest ML/AI Research Papers
-  - Software Engineering Best Practices
-  - LeetCode Problem Solving
-  - Advanced PyTorch Techniques
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🤝 Let's Collaborate!
-
-I'm always excited to collaborate on:
-
-- 🔬 **Research Projects** - Pushing the boundaries of AI/ML
-- 🌟 **Open Source** - Contributing to impactful projects
-- 💡 **Generative AI** - Building next-gen creative tools
-- 🎓 **Knowledge Sharing** - Writing, teaching, and learning together
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-rice)
-[![Twitter](https://img.shields.io/badge/Follow_me_on_Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/_Will_Rice)
-[![LeetCode](https://img.shields.io/badge/Challenge_me_on_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/will-rice/)
-[![Kaggle](https://img.shields.io/badge/Compete_on_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/willrice)
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### ✨ Thanks for visiting! ✨
-
-![](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
-
-</div>
+[wrice20@gmail.com](mailto:wrice20@gmail.com) · [LinkedIn](https://www.linkedin.com/in/william-rice/) · [Kaggle](https://www.kaggle.com/willrice)
