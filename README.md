@@ -1,6 +1,6 @@
 # Will Rice
 
-ML engineer, nine years in speech and audio.
+ML engineer, seven years in speech and audio.
 
 I work on real-time lip sync — audio-driven talking heads, and the inference
 work that gets them running in real time: 2-step distillation, distilled VAE,
